@@ -1,0 +1,23 @@
+{
+  "name": "ad-manage-center-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "set PORT=8001 && max dev",
+    "build": "max build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^5.6.1",
+    "@ant-design/pro-components": "^2.8.9",
+    "@umijs/max": "^4.4.6",
+    "antd": "^5.25.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.20",
+    "@types/react-dom": "^18.3.5",
+    "typescript": "^5.8.3"
+  }
+}

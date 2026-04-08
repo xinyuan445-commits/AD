@@ -1,0 +1,14 @@
+IF OBJECT_ID(N'dbo.Sys_User', N'U') IS NULL
+BEGIN
+  CREATE TABLE dbo.Sys_User (
+    UserID INT IDENTITY(1,1) NOT NULL PRIMARY KEY,
+    Username NVARCHAR(128) NOT NULL UNIQUE,
+    DisplayName NVARCHAR(128) NOT NULL,
+    RoleID INT NOT NULL,
+    IsActive BIT NOT NULL DEFAULT(1),
+    CreatedAt DATETIME2(0) NOT NULL,
+    CONSTRAINT FK_Sys_User_Role FOREIGN KEY (RoleID) REFERENCES dbo.Sys_Role(RoleID)
+  );
+  CREATE INDEX IX_Sys_User_RoleID ON dbo.Sys_User(RoleID);
+END;
+
